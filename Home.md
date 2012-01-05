@@ -1,5 +1,5 @@
 Welcome to the ZNoise wiki!
 
-[Start with the noise generator](https://github.com/Overdrivr/ZNoise/wiki/Using-the-noise-generator)
+[Starting with the noise generator](https://github.com/Overdrivr/ZNoise/wiki/Using-the-noise-generator)
 
 [Using FBM Complex noise properly](https://github.com/Overdrivr/ZNoise/wiki/Advices-when-using-FBM-Noise)
