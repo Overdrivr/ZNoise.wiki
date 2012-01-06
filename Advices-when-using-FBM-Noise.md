@@ -2,7 +2,7 @@ Unlike simple noises, using FBM (fractionnal brownian motion) noise can be a lit
 
 Remember the prototype of the 1D FBM function :
 
-    Get2DFBMNoiseValue(float x, double H, double lacunarity, double octaves, double resolution);
+    Get1DFBMNoiseValue(float x, double H, double lacunarity, double octaves, double resolution);
 
 At that point, you should be familiar with the x coordinate and resolution parameters. If not, consult [this tutorial].
 
