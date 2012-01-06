@@ -17,7 +17,7 @@ advised interval : (2 to 8) _at least superior to 1_
 
 The lacunarity represents the frequency difference between two successive layers. In the code, it's the resolution of the octave n+1 divided by the resolution of the octave n.
 
-advised interval : (2 to 20) _at least superior to 2_
+advised interval : (2 to 20) _at least superior to 1_
 
 ### H (Hurst parameter)
 
