@@ -11,7 +11,7 @@ There are three new parameters. As I said earlier, a complex noise is formed by 
 ### Octaves
 "octaves" is the total number of theses layers. Keep in mind that the noise function's speed is directly proportional to the number of octaves. You may have noticed that "octaves" is a decimal number, not an integer. This is hard to vizualise with the layer model, but this is taken into account inside the code. The visual difference between an integer and a decimal number of octaves is really small.
 
-advised interval : (2 to 8) _at least superior to 2_
+advised interval : (2 to 8) _at least superior to 1_
 
 ### Lacunarity
 
