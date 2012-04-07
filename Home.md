@@ -9,3 +9,5 @@ Welcome to the ZNoise wiki!
 Bienvenue sur le wiki ZNoise !
 
 [Premiers Pas](https://github.com/Overdrivr/ZNoise/wiki/Premiers-pas)
+
+[Utilisation des bruits complexes](https://github.com/Overdrivr/ZNoise/wiki/Utilisation-des-bruits-complexes)
