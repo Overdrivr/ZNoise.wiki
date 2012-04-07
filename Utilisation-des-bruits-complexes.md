@@ -23,7 +23,7 @@ intervalle conseillé : (2 à 20) _au moins supérieur à 1_
 
 Ce paramètre contrôle comment les couches sont ajoutées ensemble. Une faible valeur fera ressortir les hautes fréquences (= faible résolution), produisant un bruit similaire à un signal électronique très bruité, et une plus grande valeur va filtrer ces hautes fréquences. Choisir la valeur optimale pour ce paramètre peut être assez difficile. Dans le cas où vous choisissez une valeur trop grande, vous allez complètement filtrer les hautes fréquences, et au final vous avez utilisé du temps de calcul pour générer dans un premier temps pour rien. Essayez donc de choisir intelligemment la valeur de H en fonction du nombre d'octaves et de la lacunarité. 
 
-intervalle conseillé : (0 to 2)
+intervalle conseillé : (0 à 2)
 
 [matrix here showing H = f(octaves,lacunarity) to avoid previous effect]
 
