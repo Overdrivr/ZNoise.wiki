@@ -4,5 +4,6 @@ Welcome to the ZNoise wiki!
 
 [Using FBM Complex noise properly](https://github.com/Overdrivr/ZNoise/wiki/Advices-when-using-FBM-Noise)
 
-FR:
+Bienvenue sur le wiki ZNoise !
+
 [Premiers Pas](https://github.com/Overdrivr/ZNoise/wiki/Premiers-pas)
