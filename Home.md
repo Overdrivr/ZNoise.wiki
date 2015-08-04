@@ -2,6 +2,6 @@ Welcome to the ZNoise wiki. First, see how to [configure and install](https://gi
 
 Once you're ready, read the introduction on [using a first noise generator](https://github.com/Overdrivr/ZNoise/wiki/Using-a-first-noise-generator).
 
-You can then run the examples to get a better grasp of the library.
+You can then [run the examples](https://github.com/Overdrivr/ZNoise/wiki/Run-the-exemples) to get a better grasp of the library.
  
 Finally, you might be interested on some [practical knowledge on combined noises](https://github.com/Overdrivr/ZNoise/wiki/Advices-when-using-FBM-Noise) (fractal noises).
