@@ -1,13 +1,7 @@
-Welcome to the ZNoise wiki!
+Welcome to the ZNoise wiki. First, see how to [https://github.com/Overdrivr/ZNoise/wiki/Installation](configure and install) your project. It's easy and quick but there is some important to catch.
 
-[Starting with the noise generator](https://github.com/Overdrivr/ZNoise/wiki/Using-the-noise-generator)
+Once you're ready, read the introduction on using a first noise generator.
 
-[Using FBM Complex noise properly](https://github.com/Overdrivr/ZNoise/wiki/Advices-when-using-FBM-Noise)
-
--------------------------------------------------------------------------------------------------------------
-
-Bienvenue sur le wiki ZNoise !
-
-[Premiers Pas](https://github.com/Overdrivr/ZNoise/wiki/Premiers-pas)
-
-[Utilisation des bruits complexes](https://github.com/Overdrivr/ZNoise/wiki/Utilisation-des-bruits-complexes)
+You can then run the examples to get a better grasp of the library.
+ 
+Finally, you might be interested on some [practical knowledge on combined noises](https://github.com/Overdrivr/ZNoise/wiki/Advices-when-using-FBM-Noise) (fractal noises).
