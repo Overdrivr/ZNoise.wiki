@@ -4,4 +4,4 @@ Once you're ready, read the introduction on [using a first noise generator](http
 
 You can then [run the examples](https://github.com/Overdrivr/ZNoise/wiki/Run-the-exemples) to get a better grasp of the library.
  
-Finally, you might be interested on some [practical knowledge on combined noises](https://github.com/Overdrivr/ZNoise/wiki/Advices-when-using-FBM-Noise) (fractal noises).
+Finally, you might be interested on some [practical knowledge on combined noises](https://github.com/Overdrivr/ZNoise/wiki/Practical-knowledge-on-combined-noises) (fractal noises).
