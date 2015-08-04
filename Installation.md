@@ -9,7 +9,7 @@ ZNoise requires a C++11 compatible compiler. This is due to the two following el
 If your compiler has only partial support for C++11, chances are it's already supporting these functions. Try to add the -std=c++11 flag to your project's compiling options (or -std=gnu++11 for some compilers).
 
 
-If that doesn't work, install and use a compiler that does support C++11 features. You can use TDM-GCC distribution for instance ([http://tdm-gcc.tdragon.net/](http://tdm-gcc.tdragon.net/))
+If that doesn't work, install and use a compiler that does support C++11 features. You can use TDM-GCC distribution for instance ([http://tdm-gcc.tdragon.net/](http://tdm-gcc.tdragon.net/)).
 
 
 # Installation
