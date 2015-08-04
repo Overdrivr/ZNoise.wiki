@@ -1,4 +1,4 @@
-Welcome to the ZNoise wiki. First, see how to [configure and install](https://github.com/Overdrivr/ZNoise/wiki/Installation) your project. It's easy and quick but there is some important to catch.
+Welcome to the ZNoise wiki. First, see how to [configure and install](https://github.com/Overdrivr/ZNoise/wiki/Installation) your project. It's easy and quick but there is some important information to catch.
 
 Once you're ready, read the introduction on using a first noise generator.
 
