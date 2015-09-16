@@ -1,3 +1,4 @@
+NOTE : OUTDATED, NEEDS A REFRESH :p
 Unlike simple noises, using FBM (fractionnal brownian motion) noise can be a little hard at first. However, complex noises aren't called that way because they are hard to use, but because they are a combination of simple noises.
 
 Remember the prototype of the 1D FBM function :
